@@ -1,0 +1,22 @@
+# secrets — never commit
+.env
+/.herenow/
+
+# environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# editor/os noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+*.csv
+*.xlsx
+*.pdf
+*.docx
+*.json
+*.png
